@@ -6,7 +6,7 @@ A modern, clean, and responsive homepage built as part of a frontend assignment 
 
 ## 🚀 Live Demo
 
-👉 Add your deployed link here (Netlify / Vercel)
+👉https://raga-designers-vishal.netlify.app
 
 ---
 
